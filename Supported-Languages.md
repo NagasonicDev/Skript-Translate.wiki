@@ -1,0 +1,131 @@
+This is a (long) list of all supported languages. They are sorted alphabetically for your help.
+
+- Abkhaz
+- Acehnese
+- Acholi
+- Afrikaans
+- Albanian
+- Alur
+- Amharic
+- Arabic
+- Armenian
+- Assamese
+- Awadhi
+- Aymara
+- Azerbaijani
+- Balinese
+- Bambara
+- Bahkir
+- Basque
+- Batak Karo
+- Batak Simalungun
+- Batak Toba
+- Belarusian
+- Bemba
+- Bengali
+- Betawi
+- Bhojpuri
+- Bikol
+- Bosnian
+- Breton
+- Bulgarian
+- Buryat
+- Cantonese
+- Catalan
+- Cebuano
+- Chichewa (Nyanja)
+- Chinese (Simplified)
+- Chinese (Traditional)
+- Chuvash
+- Corsican
+- Crimean Tatar (Previously Cherokee)
+- Croatian
+- Czech
+- Danish
+- Dinka
+- Divehi
+- Dogri
+- Dombe
+- Dutch
+- Dzongkha
+- English
+- English (UK)
+- Esperanto
+- Estonian
+- Ewe
+- Fijian
+- Filipino (Tagalog)
+- Finnish
+- French
+- French (Canadian)
+- Frisian
+- Fulfulde
+- Ga
+- Galician
+- Ganda (Luganda)
+- Georgian
+- German
+- Greek
+- Guarani
+- Gujarati
+- Haitian Creole
+- Hakha Chin
+- Hausa
+- Hawaiian
+- Hebrew
+- Hiligaynon
+- Hindi
+- Hmong
+- Hungarian
+- Hunsrik
+- Icelandic
+- Igbo
+- Iloko
+- Indonesian
+- Irish
+- Italian
+- Japanese
+- Javanese
+- Kannada
+- Kapampangan
+- Kazakh
+- Khmer
+- Kiga
+- Kinyarwanda
+- Kituba
+- Konkani
+- Korean
+- Krio
+- Kurdish (Kurmanji)
+- Kurdish (Sorani)
+- Kyrgyz
+- Lao
+- Latgalian
+- Latin
+- Latvian
+- Ligurian
+- Limburgan
+- Lingala
+- Lithuanian
+- Lombard
+- Luo
+- Luxembourgish
+- Macedonian
+- Maithili
+- Makassar
+- Malagasy
+- Malay
+- Malay (Jawi)
+- Malayalam
+- Maltese
+- Maori
+- Marathi
+- Meadow Mari
+- Meiteilon (Manipuri)
+- Minang
+- Mizo
+- Mongolian
+- Myanmar (Burmese)
+- Ndebele (South)
+- Nepalbhasa (Newari)
+- Nepali
