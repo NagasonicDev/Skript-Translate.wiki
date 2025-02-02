@@ -129,3 +129,70 @@ This is a (long) list of all supported languages. They are sorted alphabetically
 - Ndebele (South)
 - Nepalbhasa (Newari)
 - Nepali
+- Northern Sotho (Sepedi, as called in the addon)
+- Norwegian
+- Nuer
+- Occitan
+- Odia (Oriya)
+- Oromo
+- Pangasinan
+- Papiamento
+- Pashto
+- Persian
+- Polish
+- Portugese
+- Portugese (Portugal)
+- Portugese (Brazil)
+- Punjabi
+- Punjabi (Shahmukhi)
+- Quechua
+- Romani
+- Romanian
+- Rundi
+- Russian
+- Samoan
+- Sango
+- Sanskrit
+- Scots Gaelic
+- Serbian
+- Sesotho
+- Seychellois Creole
+- Shan
+- Shona
+- Sicilian
+- Silesian
+- Sindhi
+- Sinhala (Sinhalese)
+- Slovak
+- Slovenian
+- Somali
+- Spanish
+- Sundanese
+- Swahili
+- Swati
+- Swedish
+- Tajik
+- Tamil
+- Tatar
+- Telugu
+- Tetum
+- Thai
+- Tigrinya
+- Tsonga
+- Tswana
+- Turkish
+- Turkmen
+- Twi (Akan)
+- Ukrainian
+- Urdu
+- Uyghur
+- Uzbek
+- Vietnamese
+- Welsh
+- Xhosa
+- Yiddish
+- Yoruba
+- Yucatec Maya
+- Zulu
+
+Congrats, you made it to the end.
